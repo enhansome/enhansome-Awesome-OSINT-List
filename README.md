@@ -240,8 +240,8 @@ Experience an advanced career journey with us! 🚀
 
 Data Leak, scam, username, domain, social
 
-* [dangerzone](https://github.com/freedomofpress/dangerzone) ⭐ 5,860 | 🐛 194 | 🌐 Python | 📅 2026-12-01 - Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs.
-* [Tookie-osint](https://github.com/alfredredbird/tookie-osint) ⭐ 3,241 | 🐛 2 | 🌐 Python | 📅 2026-11-10 - Tookie is a advanced OSINT information gathering tool that finds social media accounts based on inputs.
+* [dangerzone](https://github.com/freedomofpress/dangerzone) ⭐ 5,865 | 🐛 195 | 🌐 Python | 📅 2026-12-02 - Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs.
+* [Tookie-osint](https://github.com/alfredredbird/tookie-osint) ⭐ 3,245 | 🐛 2 | 🌐 Python | 📅 2026-11-10 - Tookie is a advanced OSINT information gathering tool that finds social media accounts based on inputs.
 * [Chiasmodon](https://github.com/chiasmod0n/chiasmodon) ⭐ 706 | 🐛 3 | 🌐 Python | 📅 2025-05-10 - Chiasmodon is an OSINT tool designed to assist in the process of gathering information about a target domain. Its primary functionality revolves around searching for domain-related data, including domain emails, domain credentials, CIDRs , ASNs , and subdomains, the tool also allows users to search Google Play application ID.
 * [Lampyre](https://lampyre.io/) - Data analysis & osint tool, obtain, visualize and analyze data in one place to see what other's can't.
 * [OffshoreLeaks](https://offshoreleaks.icij.org/) - Find out who's behind offshore companies.
@@ -326,8 +326,8 @@ Data Leak, scam, username, domain, social
 
 #### LLM Vulnerability Testing
 
-* [Garak](https://github.com/leondz/garak) ⭐ 10,271 | 🐛 643 | 🌐 Python | 📅 2026-12-01 - LLM vulnerability scanner for probing language models.
-* [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) ⭐ 7,618 | 🐛 307 | 🌐 Python | 📅 2026-12-01 - Toolkit for adding programmable guardrails to LLM applications.
+* [Garak](https://github.com/leondz/garak) ⭐ 10,288 | 🐛 648 | 🌐 Python | 📅 2026-12-02 - LLM vulnerability scanner for probing language models.
+* [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) ⭐ 7,628 | 🐛 314 | 🌐 Python | 📅 2026-12-02 - Toolkit for adding programmable guardrails to LLM applications.
 * [AI Exploits](https://github.com/protectai/ai-exploits) ⭐ 1,760 | 🐛 3 | 🌐 Python | 📅 2024-10-23 - Collection of real-world AI/ML exploits and vulnerabilities.
 * [Rebuff](https://github.com/protectai/rebuff) ⚠️ Archived - Prompt injection detector for LLM applications.
 * [LLM Fuzzer](https://github.com/mnns/LLMFuzzer) ⭐ 388 | 🐛 3 | 🌐 Python | 📅 2024-02-12 - Fuzzing framework for finding vulnerabilities in LLMs.
@@ -338,8 +338,8 @@ Data Leak, scam, username, domain, social
 
 #### AI Red Teaming & Adversarial Testing
 
-* [CleverHans](https://github.com/cleverhans-lab/cleverhans) ⭐ 6,459 | 🐛 46 | 🌐 Jupyter Notebook | 📅 2024-04-10 - Library for benchmarking ML systems' vulnerability to adversarial examples.
-* [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) ⭐ 6,337 | 🐛 25 | 🌐 Python | 📅 2026-11-27 - Python library for adversarial machine learning.
+* [CleverHans](https://github.com/cleverhans-lab/cleverhans) ⭐ 6,458 | 🐛 46 | 🌐 Jupyter Notebook | 📅 2024-04-10 - Library for benchmarking ML systems' vulnerability to adversarial examples.
+* [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) ⭐ 6,336 | 🐛 25 | 🌐 Python | 📅 2026-11-27 - Python library for adversarial machine learning.
 * [TextAttack](https://github.com/QData/TextAttack) ⭐ 3,484 | 🐛 21 | 🌐 Python | 📅 2026-08-15 - Framework for adversarial attacks in NLP.
 * [Foolbox](https://github.com/bethgelab/foolbox) ⭐ 2,984 | 🐛 29 | 🌐 Python | 📅 2025-12-03 - Python toolbox to create adversarial examples.
 * [Gandalf by Lakera](https://gandalf.lakera.ai/) - Game for testing prompt injection techniques.
@@ -348,7 +348,7 @@ Data Leak, scam, username, domain, social
 
 #### AI Model Security & Privacy
 
-* [TensorFlow Privacy](https://github.com/tensorflow/privacy) ⭐ 2,043 | 🐛 138 | 🌐 Python | 📅 2026-11-18 - Library for training ML models with differential privacy.
+* [TensorFlow Privacy](https://github.com/tensorflow/privacy) ⭐ 2,043 | 🐛 139 | 🌐 Python | 📅 2026-12-02 - Library for training ML models with differential privacy.
 * [Counterfit](https://github.com/Azure/counterfit) ⚠️ Archived - Generic automation layer for assessing security of ML models.
 * [ML Privacy Meter](https://github.com/privacytrustlab/ml_privacy_meter) ⭐ 729 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2025-04-26 - Tool to audit data privacy in statistical and ML algorithms.
 * [PrivacyRaven](https://github.com/trailofbits/PrivacyRaven) ⚠️ Archived - Privacy testing library for deep learning systems.
@@ -356,8 +356,8 @@ Data Leak, scam, username, domain, social
 
 #### AI/ML Model Analysis
 
-* [Netron](https://github.com/lutzroeder/netron) ⭐ 33,753 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-01 - Visualizer for neural network, deep learning, and ML models.
-* [Manifold](https://github.com/uber/manifold) ⭐ 1,679 | 🐛 84 | 🌐 JavaScript | 📅 2025-02-05 - Model-agnostic visual debugging tool for ML.
+* [Netron](https://github.com/lutzroeder/netron) ⭐ 33,757 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-02 - Visualizer for neural network, deep learning, and ML models.
+* [Manifold](https://github.com/uber/manifold) ⭐ 1,680 | 🐛 84 | 🌐 JavaScript | 📅 2025-02-05 - Model-agnostic visual debugging tool for ML.
 * [TensorBoard](https://www.tensorflow.org/tensorboard) - TensorFlow's visualization toolkit.
 * [What-If Tool](https://pair-code.github.io/what-if-tool/) - Interactive visual interface for ML model analysis.
 
@@ -385,7 +385,7 @@ Data Leak, scam, username, domain, social
 
 #### Research & Education
 
-* [Awesome ML for Cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,594 | 🐛 31 | 📅 2024-08-19 - ML tools and resources for cybersecurity.
+* [Awesome ML for Cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,599 | 🐛 31 | 📅 2024-08-19 - ML tools and resources for cybersecurity.
 * [AI Safety Papers](https://www.alignmentforum.org/) - Forum for AI alignment and safety research.
 * [AI Security Conference Papers](https://www.papersdigest.org/tag/ai-security/) - Academic papers on AI security.
 * [MITRE ATLAS](https://atlas.mitre.org/) - Knowledge base of adversarial tactics against ML systems.
@@ -398,31 +398,31 @@ Data Leak, scam, username, domain, social
 
 Tools for Image/Audio/Video/Doc reconnaissance
 
-* [web-check](https://github.com/Lissy93/web-check) ⭐ 35,697 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - All-in-one OSINT tool for analysing any website.
-* [Nuclei](https://github.com/projectdiscovery/nuclei) ⭐ 33,484 | 🐛 121 | 🌐 Go | 📅 2026-12-01 - Fast vulnerability scanner based on simple YAML templates.
-* [SpiderFoot](https://github.com/smicallef/spiderfoot) ⭐ 25,160 | 🐛 425 | 🌐 Python | 📅 2026-04-13 - Automated OSINT collection tool with 200+ modules for reconnaissance.
-* [Katana](https://github.com/projectdiscovery/katana) ⭐ 17,920 | 🐛 32 | 🌐 Go | 📅 2026-12-01 - Next-generation crawling and spidering framework.
-* [ffuf](https://github.com/ffuf/ffuf) ⭐ 17,145 | 🐛 249 | 🌐 Go | 📅 2026-09-26 - Fast web fuzzer written in Go.
-* [Amass](https://github.com/owasp-amass/amass) ⭐ 15,583 | 🐛 265 | 🌐 Go | 📅 2026-12-01 - In-depth attack surface mapping and asset discovery tool.
-* [Subfinder](https://github.com/projectdiscovery/subfinder) ⭐ 14,904 | 🐛 11 | 🌐 Go | 📅 2026-12-01 - Fast passive subdomain enumeration tool.
-* [Gobuster](https://github.com/OJ/gobuster) ⭐ 14,371 | 🐛 27 | 🌐 Go | 📅 2026-11-24 - Directory/file, DNS and VHost busting tool.
-* [Photon](https://github.com/s0md3v/Photon) ⭐ 13,446 | 🐛 63 | 🌐 Python | 📅 2026-10-17 - Incredibly fast crawler designed for OSINT.
-* [httpx](https://github.com/projectdiscovery/httpx) ⭐ 10,681 | 🐛 26 | 🌐 Go | 📅 2026-12-01 - Fast and multi-purpose HTTP toolkit for probing web servers.
-* [Reconftw](https://github.com/six2dez/reconftw) ⭐ 8,430 | 🐛 4 | 🌐 Shell | 📅 2026-11-30 - Automated reconnaissance tool combining multiple OSINT tools.
-* [Feroxbuster](https://github.com/epi052/feroxbuster) ⭐ 8,214 | 🐛 29 | 🌐 Rust | 📅 2026-11-12 - Fast, simple, recursive content discovery tool.
-* [Osmedeus](https://github.com/j3ssie/osmedeus) ⭐ 6,678 | 🐛 3 | 🌐 Go | 📅 2026-11-25 - Osmedeus is a Workflow Engine for Offensive Security. It was designed to build a foundation with the capability and flexibility that allows you to build your own reconnaissance system and run it on a large number of targets.
-* [Arjun](https://github.com/s0md3v/Arjun) ⭐ 6,464 | 🐛 25 | 🌐 Python | 📅 2025-02-20 - HTTP parameter discovery tool.
-* [Recon-ng](https://github.com/lanmaster53/recon-ng) ⭐ 6,077 | 🐛 40 | 🌐 Python | 📅 2026-10-05 - Full-featured web reconnaissance framework written in Python.
-* [gau](https://github.com/lc/gau) ⭐ 5,195 | 🐛 32 | 🌐 Go | 📅 2026-10-12 - Fetch known URLs from AlienVault, Wayback Machine, and Common Crawl.
-* [waybackurls](https://github.com/tomnomnom/waybackurls) ⭐ 4,614 | 🐛 49 | 🌐 Go | 📅 2024-05-01 - Fetch all URLs that the Wayback Machine knows about for a domain.
+* [web-check](https://github.com/Lissy93/web-check) ⭐ 35,716 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - All-in-one OSINT tool for analysing any website.
+* [Nuclei](https://github.com/projectdiscovery/nuclei) ⭐ 33,519 | 🐛 122 | 🌐 Go | 📅 2026-12-02 - Fast vulnerability scanner based on simple YAML templates.
+* [SpiderFoot](https://github.com/smicallef/spiderfoot) ⭐ 25,198 | 🐛 425 | 🌐 Python | 📅 2026-04-13 - Automated OSINT collection tool with 200+ modules for reconnaissance.
+* [Katana](https://github.com/projectdiscovery/katana) ⭐ 17,928 | 🐛 32 | 🌐 Go | 📅 2026-12-02 - Next-generation crawling and spidering framework.
+* [ffuf](https://github.com/ffuf/ffuf) ⭐ 17,152 | 🐛 249 | 🌐 Go | 📅 2026-09-26 - Fast web fuzzer written in Go.
+* [Amass](https://github.com/owasp-amass/amass) ⭐ 15,586 | 🐛 265 | 🌐 Go | 📅 2026-12-02 - In-depth attack surface mapping and asset discovery tool.
+* [Subfinder](https://github.com/projectdiscovery/subfinder) ⭐ 14,909 | 🐛 1 | 🌐 Go | 📅 2026-12-02 - Fast passive subdomain enumeration tool.
+* [Gobuster](https://github.com/OJ/gobuster) ⭐ 14,374 | 🐛 27 | 🌐 Go | 📅 2026-11-24 - Directory/file, DNS and VHost busting tool.
+* [Photon](https://github.com/s0md3v/Photon) ⭐ 13,451 | 🐛 63 | 🌐 Python | 📅 2026-10-17 - Incredibly fast crawler designed for OSINT.
+* [httpx](https://github.com/projectdiscovery/httpx) ⭐ 10,690 | 🐛 18 | 🌐 Go | 📅 2026-12-02 - Fast and multi-purpose HTTP toolkit for probing web servers.
+* [Reconftw](https://github.com/six2dez/reconftw) ⭐ 8,433 | 🐛 4 | 🌐 Shell | 📅 2026-11-30 - Automated reconnaissance tool combining multiple OSINT tools.
+* [Feroxbuster](https://github.com/epi052/feroxbuster) ⭐ 8,215 | 🐛 32 | 🌐 Rust | 📅 2026-12-01 - Fast, simple, recursive content discovery tool.
+* [Osmedeus](https://github.com/j3ssie/osmedeus) ⭐ 6,681 | 🐛 3 | 🌐 Go | 📅 2026-11-25 - Osmedeus is a Workflow Engine for Offensive Security. It was designed to build a foundation with the capability and flexibility that allows you to build your own reconnaissance system and run it on a large number of targets.
+* [Arjun](https://github.com/s0md3v/Arjun) ⭐ 6,467 | 🐛 25 | 🌐 Python | 📅 2025-02-20 - HTTP parameter discovery tool.
+* [Recon-ng](https://github.com/lanmaster53/recon-ng) ⭐ 6,079 | 🐛 40 | 🌐 Python | 📅 2026-10-05 - Full-featured web reconnaissance framework written in Python.
+* [gau](https://github.com/lc/gau) ⭐ 5,197 | 🐛 32 | 🌐 Go | 📅 2026-10-12 - Fetch known URLs from AlienVault, Wayback Machine, and Common Crawl.
+* [waybackurls](https://github.com/tomnomnom/waybackurls) ⭐ 4,617 | 🐛 49 | 🌐 Go | 📅 2024-05-01 - Fetch all URLs that the Wayback Machine knows about for a domain.
 * [ivre](https://github.com/ivre/ivre) ⭐ 4,235 | 🐛 52 | 🌐 Python | 📅 2026-11-20 - Network recon framework to build alternatives to Shodan/ZoomEye/Censys.
 * [Raccoon](https://github.com/evyatarmeged/Raccoon) ⭐ 4,084 | 🐛 15 | 🌐 Python | 📅 2026-04-21 - High performance offensive security tool for reconnaissance and vulnerability scanning.
-* [Findomain](https://github.com/Findomain/Findomain) ⭐ 3,848 | 🐛 3 | 🌐 Rust | 📅 2026-11-28 - Fast domain recognition tool with screenshotting, port scan, and subdomain monitoring.
-* [RedAmon](https://github.com/samugit83/redamon) ⭐ 3,560 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - Self-hosted AI penetration testing framework whose recon pipeline runs 40+ tools in parallel (subdomains, ports, services, URLs; passive sources only in stealth mode) and maps the target's attack surface into a Neo4j graph.
+* [Findomain](https://github.com/Findomain/Findomain) ⭐ 3,850 | 🐛 2 | 🌐 Rust | 📅 2026-11-28 - Fast domain recognition tool with screenshotting, port scan, and subdomain monitoring.
+* [RedAmon](https://github.com/samugit83/redamon) ⭐ 3,592 | 🐛 4 | 🌐 Python | 📅 2026-12-02 - Self-hosted AI penetration testing framework whose recon pipeline runs 40+ tools in parallel (subdomains, ports, services, URLs; passive sources only in stealth mode) and maps the target's attack surface into a Neo4j graph.
 * [log4j-scan](https://github.com/fullhunt/log4j-scan) ⭐ 3,424 | 🐛 34 | 🌐 Python | 📅 2022-11-23 - A fully automated, accurate, and extensive scanner for finding log4j RCE CVE-2021-44228.
-* [ParamSpider](https://github.com/devanshbatham/ParamSpider) ⭐ 3,217 | 🐛 40 | 🌐 Python | 📅 2026-03-07 - Mining parameters from dark corners of web archives.
-* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,335 | 🐛 6 | 🌐 Python | 📅 2026-11-22 - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, orchestrating 80+ offensive tools as an MCP host with proof of exploitation and a local privacy gateway (the LLM never sees real IPs or credentials).
-* [WebSift](https://github.com/s-r-e-e-r-a-j/WebSift) ⭐ 595 | 🐛 0 | 🌐 Shell | 📅 2026-02-24 - Web reconnaissance tool for gathering information about websites.
+* [ParamSpider](https://github.com/devanshbatham/ParamSpider) ⭐ 3,218 | 🐛 40 | 🌐 Python | 📅 2026-03-07 - Mining parameters from dark corners of web archives.
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,340 | 🐛 6 | 🌐 Python | 📅 2026-11-22 - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, orchestrating 80+ offensive tools as an MCP host with proof of exploitation and a local privacy gateway (the LLM never sees real IPs or credentials).
+* [WebSift](https://github.com/s-r-e-e-r-a-j/WebSift) ⭐ 596 | 🐛 0 | 🌐 Shell | 📅 2026-02-24 - Web reconnaissance tool for gathering information about websites.
 * [FaceCheck](https://facecheck.id/) - Upload a face of a person of interest and discover their social media profiles, appearances in blogs, video, and news websites.
 * [Odin](https://search.odin.io/) - An internet scanning and threat hunting tool. Can used for domain, ip, port, cve...
 * [cyscan.io](https://cyscan.io/) - Cyber URL Scanner is an advanced tool for analyzing website security. Using the latest cybersecurity technologies, we offer comprehensive URL scanning to detect potential threats.
@@ -512,7 +512,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## Toolset
 
 * [mitaka](https://github.com/ninoseki/mitaka) ⭐ 1,901 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A browser extension for OSINT search.
-* [Seekr](https://github.com/seekr-osint/seekr) ⭐ 898 | 🐛 65 | 🌐 Go | 📅 2026-06-16 - All-In-One OSINT tool with neat web interface.
+* [Seekr](https://github.com/seekr-osint/seekr) ⭐ 899 | 🐛 65 | 🌐 Go | 📅 2026-06-16 - All-In-One OSINT tool with neat web interface.
 * [NullSec Linux](https://github.com/bad-antics/nullsec-linux) ⭐ 90 | 🐛 2 | 🌐 Shell | 📅 2026-04-17 - Security-focused Linux distribution with 135+ pre-configured OSINT and security tools for penetration testing and reconnaissance.
 * [bgp.tools](https://bgp.tools/) - BGP.tools is a website that provides a collection of tools and utilities related to the Border Gateway Protocol (BGP), which is the protocol used for routing Internet traffic between autonomous systems (ASes).
 * [CyberChef](https://gchq.github.io/CyberChef/) - Encode/Decode strings.
@@ -648,7 +648,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Downloader
 
-* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 212,116 | 🐛 2,780 | 🌐 Python | 📅 2026-12-01 - Command-line program to download videos from YouTube.com and other video sites.
+* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 212,436 | 🐛 2,767 | 🌐 Python | 📅 2026-12-02 - Command-line program to download videos from YouTube.com and other video sites.
 * [SaveTheVideo](https://savethevideo.com/) - Online video downloader for many sites including YouTube.
 * [Imgur Album Downloader](https://dschep.github.io/imgur-album-downloader/#/) - A Pure client-side webapp to download entire or parts of Imgur albums.
 * [Export Comments](https://exportcomments.com/) - Easily exports all comments from your social media posts to Excel file.
@@ -713,8 +713,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Resources
 
-* [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ⭐ 31,502 | 🐛 3 | 📅 2026-11-29 - A curated list of amazingly awesome OSINT.
-* [sinwindie/OSINT](https://github.com/sinwindie/OSINT) ⭐ 3,842 | 🐛 9 | 🌐 Python | 📅 2023-06-30 - Collections of tools and methods created to aid in OSINT collection.
+* [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ⭐ 31,554 | 🐛 5 | 📅 2026-11-29 - A curated list of amazingly awesome OSINT.
+* [sinwindie/OSINT](https://github.com/sinwindie/OSINT) ⭐ 3,844 | 🐛 9 | 🌐 Python | 📅 2023-06-30 - Collections of tools and methods created to aid in OSINT collection.
 * [Awesome Deblurring](https://github.com/subeeshvasu/Awesome-Deblurring) ⭐ 2,922 | 🐛 1 | 📅 2025-06-29 - A curated list of resources for Image and Video Deblurring.
 * [Ph055a OSINT\_Collection](https://github.com/Ph055a/OSINT_Collection) ⚠️ Archived - Maintained collection of OSINT related resources. (All Free & Actionable).
 * [QueryTool](https://github.com/oryon-osint/querytool) ⭐ 329 | 🐛 2 | 🌐 HTML | 📅 2026-08-14 - Querytool is an OSINT framework based on Google Spreadsheets. With this tool you can perform complex search of terms, people, email addresses, files and many more.
@@ -775,12 +775,12 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Threat Intel
 
-* [Sigma Rules](https://github.com/SigmaHQ/sigma) ⭐ 11,623 | 🐛 414 | 🌐 Python | 📅 2026-12-01 - Generic signature format for SIEM systems.
-* [OpenCTI](https://github.com/OpenCTI-Platform/opencti) ⭐ 10,477 | 🐛 2,239 | 🌐 TypeScript | 📅 2026-12-01 - Open cyber threat intelligence platform.
-* [intelowlproject/IntelOwl](https://github.com/intelowlproject/IntelOwl) ⭐ 4,841 | 🐛 102 | 🌐 Python | 📅 2026-12-01 - Manage your Threat Intelligence at scale.
-* [YETI](https://github.com/yeti-platform/yeti) ⭐ 2,052 | 🐛 71 | 🌐 Python | 📅 2026-11-30 - Your everyday threat intelligence platform.
+* [Sigma Rules](https://github.com/SigmaHQ/sigma) ⭐ 11,626 | 🐛 410 | 🌐 Python | 📅 2026-12-02 - Generic signature format for SIEM systems.
+* [OpenCTI](https://github.com/OpenCTI-Platform/opencti) ⭐ 10,484 | 🐛 2,230 | 🌐 TypeScript | 📅 2026-12-02 - Open cyber threat intelligence platform.
+* [intelowlproject/IntelOwl](https://github.com/intelowlproject/IntelOwl) ⭐ 4,845 | 🐛 106 | 🌐 Python | 📅 2026-12-02 - Manage your Threat Intelligence at scale.
+* [YETI](https://github.com/yeti-platform/yeti) ⭐ 2,053 | 🐛 71 | 🌐 Python | 📅 2026-11-30 - Your everyday threat intelligence platform.
 * [APTnotes](https://github.com/aptnotes/data) ⭐ 1,821 | 🐛 32 | 📅 2024-12-16 - APTnotes is a repository of publicly-available papers and blogs (sorted by year) related to malicious campaigns/activity/software that have been associated with vendor-defined APT (Advanced Persistent Threat) groups and/or tool-sets.
-* [C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) ⭐ 759 | 🐛 2 | 🌐 REXX | 📅 2026-12-01 - C2 intelligence feeds for threat hunting.
+* [C2IntelFeeds](https://github.com/drb-ra/C2IntelFeeds) ⭐ 761 | 🐛 2 | 🌐 REXX | 📅 2026-12-02 - C2 intelligence feeds for threat hunting.
 * [DarkTracer](https://darktracer.in/) - Comprehensive OSINT intelligence platform built for digital footprint audits, identity resolution, asset mapping, and breach scanning across India.
 * [defend.network](https://defend.network) - Free, no-login cyber threat intelligence with daily threat briefings and weekly vulnerability reports; every CVE cross-checked against NVD and the CISA KEV catalog, structured by threat type, industry, and severity.
 * [ICHI](https://ichi.global) - Free, source-transparent daily internet cyber-health barometer aggregating real-time telemetry, threat news, and signals from dozens of public feeds; directional outside-in view of internet-wide conditions, not an org-specific risk score.
@@ -843,7 +843,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 * [osrframework](https://pypi.org/project/osrframework/) - OSRFramework, the Open Sources Research Framework is a AGPLv3+ project by i3visio focused on providing API and tools to perform more accurate online researches.
 * [Google Custom Search](https://cse.google.com/cse?cx=017648920863780530960:lddgpbzqgoi) - Google custom search engine.
 * [OSINT Search Engine](https://cse.google.com/cse/publicurl?cx=006290531980334157382:qcaf4enph7i) - Custom search engine.
-* [LinkScope](https://github.com/AccentuSoft/LinkScope_Client) ⭐ 499 | 🐛 2 | 🌐 Python | 📅 2025-03-04 - LinkScope allows you to perform online investigations by representing information as discrete pieces of data, called Entities.
+* [LinkScope](https://github.com/AccentuSoft/LinkScope_Client) ⭐ 500 | 🐛 2 | 🌐 Python | 📅 2025-03-04 - LinkScope allows you to perform online investigations by representing information as discrete pieces of data, called Entities.
 * [IOA](https://www.io-archive.org/) - The Information Operation Archive hosts publicly available and rigorously attributed datapoints from known Information Operations on social media platforms.
 * [ApifyForge](https://apifyforge.com) - 93 MCP intelligence servers and 300+ data tools for automated OSINT. AML screening, sanctions checks (OFAC, OpenSanctions, Interpol), beneficial ownership, corporate due diligence, SEC filings, cybersecurity attack surface analysis. Each server queries 7-18 sources in parallel.
 * [Crime Brasil](https://crimebrasil.com.br/) - Brazilian crime data platform with \~3M geocoded incidents (national + state/municipality/neighborhood drilldowns). Free REST API, CSV/Parquet exports, CC BY 4.0 licensed. Useful for investigators, journalists, and researchers working Brazilian leads.
@@ -882,10 +882,10 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Username
 
-* [sherlock](https://github.com/sherlock-project/sherlock) ⭐ 119,991 | 🐛 455 | 🌐 Python | 📅 2026-12-01 - Hunt down social media accounts by username across social networks.
-* [Blackbird](https://github.com/p1ngul1n0/blackbird) ⭐ 10,371 | 🐛 16 | 🌐 Python | 📅 2026-11-03 - OSINT tool to search for accounts by username across social networks.
-* [user-scanner](https://github.com/kaifcodec/user-scanner) ⭐ 5,821 | 🐛 22 | 🌐 Python | 📅 2026-11-25 - Check a username's presence across popular dev/social/creator sites and games.
-* [snoop](https://github.com/snooppr/snoop) ⭐ 4,079 | 🐛 1 | 🌐 Python | 📅 2026-11-22 - Snoop Project One of the most promising OSINT tools to search for nicknames. Over 4000+ sites (THE BEST ONE).
+* [sherlock](https://github.com/sherlock-project/sherlock) ⭐ 120,411 | 🐛 455 | 🌐 Python | 📅 2026-12-02 - Hunt down social media accounts by username across social networks.
+* [Blackbird](https://github.com/p1ngul1n0/blackbird) ⭐ 10,385 | 🐛 16 | 🌐 Python | 📅 2026-11-03 - OSINT tool to search for accounts by username across social networks.
+* [user-scanner](https://github.com/kaifcodec/user-scanner) ⭐ 5,840 | 🐛 23 | 🌐 Python | 📅 2026-11-25 - Check a username's presence across popular dev/social/creator sites and games.
+* [snoop](https://github.com/snooppr/snoop) ⭐ 4,079 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - Snoop Project One of the most promising OSINT tools to search for nicknames. Over 4000+ sites (THE BEST ONE).
 * [Nexfil](https://github.com/thewhiteh4t/nexfil) ⭐ 2,653 | 🐛 9 | 🌐 Python | 📅 2023-09-30 - OSINT tool for finding profiles by username.
 * [Profil3r](https://github.com/Greyjedix/Profil3r) ⭐ 675 | 🐛 2 | 📅 2024-04-11 - OSINT intelligence-gathering tool to reconstruct digital profiles across platforms.
 * [namechk](https://namechk.com/) - Check available username across 30 domain 90 social sites.
@@ -915,13 +915,13 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## Email
 
 * [mosint](https://github.com/alpkeskin/mosint) ⭐ 6,106 | 🐛 29 | 🌐 Go | 📅 2024-02-02 - Automated e-mail OSINT tool for gathering information about email addresses.
-* [user-scanner](https://github.com/kaifcodec/user-scanner.git) ⭐ 5,821 | 🐛 22 | 🌐 Python | 📅 2026-11-25 - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
-* [email2phonenumber](https://github.com/martinvigo/email2phonenumber) ⭐ 2,844 | 🐛 9 | 🌐 Python | 📅 2024-07-26 - A OSINT tool to obtain a target's phone number just by having his email address.
-* [MailAccess](https://github.com/KatrielMoses/MailAccess) ⭐ 1,862 | 🐛 3 | 🌐 Python | 📅 2026-11-17 - All-in-one email OSINT tool. Checks 800+ platforms via Holehe, WhatsMyName, and user-scanner, with breach detection, Hudson Rock infostealer intel, and identity clustering.
-* [WhatBreach](https://github.com/Ekultek/WhatBreach) ⭐ 1,709 | 🐛 16 | 🌐 Python | 📅 2025-08-14 - OSINT tool to find breached emails, databases, pastes, and relevant information.
-* [Crosslinked](https://github.com/m8sec/CrossLinked) ⭐ 1,659 | 🐛 12 | 🌐 Python | 📅 2024-11-26 - LinkedIn enumeration to extract employee names for email generation.
-* [buster](https://github.com/sham00n/buster) ⭐ 1,451 | 🐛 33 | 🌐 Python | 📅 2020-03-26 - An advanced tool for email reconnaissance.
-* [Mailcat](https://github.com/sharsil/mailcat) ⭐ 970 | 🐛 2 | 🌐 Python | 📅 2026-09-05 - Find email addresses of a person from their username.
+* [user-scanner](https://github.com/kaifcodec/user-scanner.git) ⭐ 5,840 | 🐛 23 | 🌐 Python | 📅 2026-11-25 - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
+* [email2phonenumber](https://github.com/martinvigo/email2phonenumber) ⭐ 2,845 | 🐛 9 | 🌐 Python | 📅 2024-07-26 - A OSINT tool to obtain a target's phone number just by having his email address.
+* [MailAccess](https://github.com/KatrielMoses/MailAccess) ⭐ 1,864 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - All-in-one email OSINT tool. Checks 800+ platforms via Holehe, WhatsMyName, and user-scanner, with breach detection, Hudson Rock infostealer intel, and identity clustering.
+* [WhatBreach](https://github.com/Ekultek/WhatBreach) ⭐ 1,710 | 🐛 16 | 🌐 Python | 📅 2025-08-14 - OSINT tool to find breached emails, databases, pastes, and relevant information.
+* [Crosslinked](https://github.com/m8sec/CrossLinked) ⭐ 1,660 | 🐛 12 | 🌐 Python | 📅 2024-11-26 - LinkedIn enumeration to extract employee names for email generation.
+* [buster](https://github.com/sham00n/buster) ⭐ 1,451 | 🐛 34 | 🌐 Python | 📅 2020-03-26 - An advanced tool for email reconnaissance.
+* [Mailcat](https://github.com/sharsil/mailcat) ⭐ 971 | 🐛 2 | 🌐 Python | 📅 2026-09-05 - Find email addresses of a person from their username.
 * [ContactOut](https://contactout.com/) - Chrome extension and search engine to uncover personal and work emails and phone numbers.
 * [Voila Norbert](https://www.voilanorbert.com/) - Locate and verify corporate email addresses using name and domain queries.
 * [Email Lookup](https://epieos.com/) - The ultimate OSINT tool for email and phone reverse lookup.
@@ -966,8 +966,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Phone
 
-* [GhostTrack](https://github.com/HunxByts/GhostTrack) ⭐ 21,009 | 🐛 150 | 🌐 Python | 📅 2024-01-11 - Useful tool to track location or mobile number.
-* [Moriarty-Project](https://github.com/AzizKpln/Moriarty-Project) ⭐ 2,159 | 🐛 4 | 🌐 Python | 📅 2026-09-09 - Moriarty Project is a powerful web based phone number investigation tool. It has 6 features and it allows you to choose either all features, or the features you like.
+* [GhostTrack](https://github.com/HunxByts/GhostTrack) ⭐ 21,029 | 🐛 150 | 🌐 Python | 📅 2024-01-11 - Useful tool to track location or mobile number.
+* [Moriarty-Project](https://github.com/AzizKpln/Moriarty-Project) ⭐ 2,160 | 🐛 4 | 🌐 Python | 📅 2026-09-09 - Moriarty Project is a powerful web based phone number investigation tool. It has 6 features and it allows you to choose either all features, or the features you like.
 * [PhoneInfoga](https://sundowndev.github.io/phoneinfoga/) - Advanced open-source tool for scanning and investigating international phone numbers.
 * [1Lookup](https://www.1lookup.io/tools/reverse-phone-lookup) - Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status.
 * [CallSpy](https://callspy.profiler.me/) - Get real-time details about any phone number from our 10+ sources, including Truecaller, Eyecon, CallApp, and many more.
@@ -1010,8 +1010,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Social Media
 
-* [last30days](https://github.com/mvanhorn/last30days-skill) ⭐ 78,782 | 🐛 84 | 🌐 Python | 📅 2026-12-01 - Agent skill that searches Reddit, X, YouTube, TikTok, and Hacker News for a topic's last 30 days and writes a cited summary.
-* [trape](https://github.com/jofpin/trape) ⭐ 9,088 | 🐛 255 | 🌐 Python | 📅 2024-06-20 - People tracker on the Internet: OSINT analysis and research tool.
+* [last30days](https://github.com/mvanhorn/last30days-skill) ⭐ 79,547 | 🐛 29 | 🌐 Python | 📅 2026-12-02 - Agent skill that searches Reddit, X, YouTube, TikTok, and Hacker News for a topic's last 30 days and writes a cited summary.
+* [trape](https://github.com/jofpin/trape) ⭐ 9,090 | 🐛 255 | 🌐 Python | 📅 2024-06-20 - People tracker on the Internet: OSINT analysis and research tool.
 * [Who posted what?](https://whopostedwhat.com/) - Whopostedwhat.com is a non public Facebook keyword search for people who work in the public interest. It allows you to search keywords on specific dates.
 * [SOCMINT](https://start.me/p/Wp1kpe/socmint) - Some of the best tools.
 * [SocialMap](https://vincos.it/world-map-of-social-networks/) - World map of social media.
@@ -1130,7 +1130,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 * [Google Finder](https://tools.epieos.com/google-account.php) - Find out google info like name by email id.
 * [Google Social Search](https://www.social-searcher.com/google-social-search/) - Top Social Networks Search Results Dashboard.
 * [Google+ & LinkedIn](https://one-plus.github.io/G+Link) - Search by fields.
-* [GHunt](https://github.com/mxrch/GHunt) ⭐ 19,933 | 🐛 79 | 🌐 Python | 📅 2026-04-10 - Offensive Google framework.
+* [GHunt](https://github.com/mxrch/GHunt) ⭐ 19,942 | 🐛 79 | 🌐 Python | 📅 2026-04-10 - Offensive Google framework.
 * [Google+ Photo Custom Search](https://cse.google.com/cse/publicurl?cx=006205189065513216365:uo99tr1fxjq) - Custom google search.
 
 <br>
@@ -1139,7 +1139,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Dork
 
-* [GitDorker](https://github.com/obheda12/GitDorker) ⭐ 2,599 | 🐛 22 | 🌐 Python | 📅 2024-08-03 - A Python program to scrape secrets from GitHub through usage of a large repository of dorks.
+* [GitDorker](https://github.com/obheda12/GitDorker) ⭐ 2,600 | 🐛 22 | 🌐 Python | 📅 2024-08-03 - A Python program to scrape secrets from GitHub through usage of a large repository of dorks.
 * [Google Dork Cheatsheet](https://github.com/robyfirnandoyusuf/Google-Dork-Cheatsheet) ⭐ 70 | 🐛 0 | 📅 2022-04-11 - Google dorks cheatsheet.
 * [Dorkgpt](https://www.dorkgpt.com/) - Generate google dork with AI.
 * [DorkSearch](https://dorksearch.com/) - Google dorking made easy with pre-built search queries.
@@ -1185,12 +1185,12 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## Instagram
 
-* [Osintgram](https://github.com/Datalux/Osintgram) ⭐ 15,993 | 🐛 9 | 🌐 Python | 📅 2026-10-30 - Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any users by its nickname.
-* [toutatis](https://github.com/megadose/toutatis) ⭐ 4,491 | 🐛 391 | 🌐 Python | 📅 2024-12-05 - Extract information from Instagram accounts such as e-mails, phone numbers and more.
-* [yesitsme](https://github.com/blackeko/yesitsme) ⭐ 3,202 | 🐛 26 | 🌐 Python | 📅 2024-08-17 - Simple OSINT script to find Instagram profiles by name and e-mail/phone.
+* [Osintgram](https://github.com/Datalux/Osintgram) ⭐ 16,014 | 🐛 9 | 🌐 Python | 📅 2026-10-30 - Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any users by its nickname.
+* [toutatis](https://github.com/megadose/toutatis) ⭐ 4,495 | 🐛 393 | 🌐 Python | 📅 2024-12-05 - Extract information from Instagram accounts such as e-mails, phone numbers and more.
+* [yesitsme](https://github.com/blackeko/yesitsme) ⭐ 3,204 | 🐛 26 | 🌐 Python | 📅 2024-08-17 - Simple OSINT script to find Instagram profiles by name and e-mail/phone.
 * [osi.ig](https://github.com/th3unkn0n/osi.ig) ⭐ 1,598 | 🐛 52 | 🌐 Python | 📅 2024-02-01 - Information Gathering Instagram.
 * [SoIG](https://github.com/yezz123/SoIG) ⭐ 465 | 🐛 8 | 🌐 Python | 📅 2026-06-28 - OSINT Tool gets a range of information from an Instagram account.
-* [insto](https://github.com/subzeroid/insto) ⭐ 155 | 🐛 4 | 🌐 Python | 📅 2026-11-01 - Interactive Instagram OSINT CLI (REPL + one-shot) with watch/diff snapshots and Maltego-ready CSV/JSON export; pluggable HikerAPI/aiograpi backends.
+* [insto](https://github.com/subzeroid/insto) ⭐ 156 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - Interactive Instagram OSINT CLI (REPL + one-shot) with watch/diff snapshots and Maltego-ready CSV/JSON export; pluggable HikerAPI/aiograpi backends.
 * [insta-dl](https://github.com/subzeroid/insta-dl) ⭐ 21 | 🐛 2 | 🌐 Python | 📅 2026-09-18 - Async Instagram downloader CLI for profiles, posts, reels, stories, highlights, hashtags, and comments with JSON metadata, original timestamps, and pluggable HikerAPI/aiograpi backends.
 * [InstaHunt](https://instahunt.co/) - InstaHunt shows you Instagram places and posts surrounding the chosen geographic location.
 * [Instagram Deep Photo Search Engine](https://cse.google.com/cse?cx=017261104271573007538:ffk_jpt64gy) - Custom instagram deep photo search.
@@ -1557,8 +1557,8 @@ custom made google search engine for perticular fields
 
 ## Metadata & File Analysis
 
-* [Binwalk](https://github.com/ReFirmLabs/binwalk) ⭐ 14,757 | 🐛 103 | 🌐 Rust | 📅 2026-08-11 - Firmware analysis tool for embedded file extraction.
-* [FOCA](https://github.com/ElevenPaths/FOCA) ⭐ 3,682 | 🐛 26 | 🌐 C# | 📅 2022-12-08 - Metadata analysis tool for documents and files.
+* [Binwalk](https://github.com/ReFirmLabs/binwalk) ⭐ 14,762 | 🐛 103 | 🌐 Rust | 📅 2026-08-11 - Firmware analysis tool for embedded file extraction.
+* [FOCA](https://github.com/ElevenPaths/FOCA) ⭐ 3,685 | 🐛 26 | 🌐 C# | 📅 2022-12-08 - Metadata analysis tool for documents and files.
 * [Metagoofil](https://github.com/laramies/metagoofil) ⭐ 1,380 | 🐛 21 | 🌐 Python | 📅 2024-03-21 - Metadata harvester from public documents.
 * [MetaClean](https://github.com/Moresyl/metaclean) ⭐ 30 | 🐛 2 | 🌐 Rust | 📅 2026-11-04 - Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.
 * [ExifTool](https://exiftool.org/) - Platform-independent library and command-line application for reading, writing and editing meta information.
@@ -1632,7 +1632,7 @@ custom made google search engine for perticular fields
 
 ## Open Directory
 
-* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,593 | 🐛 172 | 📅 2026-11-30 - A topic-centric list of HQ open datasets.
+* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,619 | 🐛 173 | 📅 2026-12-02 - A topic-centric list of HQ open datasets.
 * [Open Directory Finder](https://odfinder.github.io/) - This small Program allows you to find open directories on the web. This program uses Google advance search. Can find any video, audio or other files.
 * [Opendirsearch.abifog.com](https://opendirsearch.abifog.com/) - Find open directories with this tool. It uses google's engine for the actual search.
 * [Archive-it.org](https://archive-it.org/) - A digital library of Internet sites and other cultural artifacts in digital form. Like a paper library, we provide free access to researchers, historians, scholars, people with print disabilities, and the general public.
@@ -1671,7 +1671,7 @@ custom made google search engine for perticular fields
 
 ## Source Codes
 
-* [Shhgit](https://github.com/eth0izzle/shhgit) ⭐ 3,996 | 🐛 33 | 🌐 JavaScript | 📅 2025-02-28 - Find secrets in your code. Secrets detection for your GitHub, GitLab and Bitbucket repositories.
+* [Shhgit](https://github.com/eth0izzle/shhgit) ⭐ 3,997 | 🐛 33 | 🌐 JavaScript | 📅 2025-02-28 - Find secrets in your code. Secrets detection for your GitHub, GitLab and Bitbucket repositories.
 * [git-hound](https://github.com/tillson/git-hound) ⭐ 1,476 | 🐛 3 | 🌐 Go | 📅 2026-02-10 - Reconnaissance tool for GitHub code search. Scans for exposed API keys across all of GitHub, not just known repos and orgs.
 * [Zen](https://github.com/s0md3v/Zen) ⭐ 601 | 🐛 4 | 🌐 Python | 📅 2019-05-05 - Find emails of Github users.
 * [Pastes Search Engine](https://cse.google.com/cse?cx=661713d0371832a02) - Custom google search.
@@ -1791,7 +1791,7 @@ custom made google search engine for perticular fields
 
 ## Malware
 
-* [theZoo](https://github.com/ytisf/theZoo) ⭐ 13,620 | 🐛 89 | 🌐 Python | 📅 2026-09-14 - A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public.
+* [theZoo](https://github.com/ytisf/theZoo) ⭐ 13,623 | 🐛 89 | 🌐 Python | 📅 2026-09-14 - A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public.
 * [aptnotes/data](https://github.com/aptnotes/data) ⭐ 1,821 | 🐛 32 | 📅 2024-12-16 - APTnotes is a repository of publicly-available papers and blogs (sorted by year) related to malicious campaigns/activity/software that have been associated with vendor-defined APT (Advanced Persistent Threat) groups and/or tool-sets.
 * [exploit-database-papers](https://github.com/offensive-security/exploitdb-papers) ⚠️ Archived - The legacy Exploit Database paper repository.
 * [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - Malpedia is to provide a resource for rapid identification and actionable context when investigating malware. Openness to curated contributions shall ensure an accountable level of quality in order to foster meaningful and reproducible research.
@@ -1967,7 +1967,7 @@ custom made google search engine for perticular fields
 
 ## Geo
 
-* [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) ⭐ 8,009 | 🐛 28 | 🌐 Python | 📅 2026-11-29 - Agent skill for Claude Code, Codex, Cursor and others that geolocates a photo with no text in it, using OpenStreetMap geometry, elevation skylines, satellite imagery and street view. Outputs camera position, heading and an evidence image.
+* [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) ⭐ 8,088 | 🐛 24 | 🌐 Python | 📅 2026-12-02 - Agent skill for Claude Code, Codex, Cursor and others that geolocates a photo with no text in it, using OpenStreetMap geometry, elevation skylines, satellite imagery and street view. Outputs camera position, heading and an evidence image.
 * [geoint-py](https://github.com/gisfromscratch/geoint-py) ⭐ 11 | 🐛 2 | 🌐 Python | 📅 2023-05-21 - A bunch of geospatial intelligence workflows implemented using Python.
 * [GeoSpy](https://geospy.web.app/) - Photo location prediction using AI.
 * [GeoInfer](https://geoinfer.com/en) - AI-powered image geolocation tool that predicts the location of any photo using deep learning.
@@ -2021,8 +2021,8 @@ custom made google search engine for perticular fields
 
 ## Darknet
 
-* [robin](https://github.com/apurvsinghgautam/robin) ⭐ 8,181 | 🐛 2 | 🌐 Python | 📅 2026-10-03 - AI-Powered Dark Web OSINT Tool for investigation and analysis.
-* [TorBot](https://github.com/DedSecInside/TorBot) ⭐ 5,278 | 🐛 7 | 🌐 Python | 📅 2026-11-29 - Dark Web OSINT Tool for crawling and analyzing Tor network.
+* [robin](https://github.com/apurvsinghgautam/robin) ⭐ 8,197 | 🐛 2 | 🌐 Python | 📅 2026-10-03 - AI-Powered Dark Web OSINT Tool for investigation and analysis.
+* [TorBot](https://github.com/DedSecInside/TorBot) ⭐ 5,283 | 🐛 7 | 🌐 Python | 📅 2026-11-29 - Dark Web OSINT Tool for crawling and analyzing Tor network.
 * [onionland](https://onionland.io/) - Search engine for onion sites.
 * [Danex.io](http://danex.io/) - Dark web search Engine tool.
 * [ransomwatch 👀 🦅](https://ransomwatch.telemetry.ltd/#/INDEX) - The transparent ransomware claim tracker.
@@ -2512,10 +2512,10 @@ custom made google search engine for perticular fields
 
 ### Web Security Testing
 
-* [XSStrike](https://github.com/s0md3v/XSStrike) ⭐ 15,293 | 🐛 93 | 🌐 Python | 📅 2025-04-26 - Advanced XSS detection and exploitation suite.
-* [Commix](https://github.com/commixproject/commix) ⭐ 5,920 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Automated OS command injection and exploitation tool.
+* [XSStrike](https://github.com/s0md3v/XSStrike) ⭐ 15,295 | 🐛 93 | 🌐 Python | 📅 2025-04-26 - Advanced XSS detection and exploitation suite.
+* [Commix](https://github.com/commixproject/commix) ⭐ 5,922 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Automated OS command injection and exploitation tool.
 * [w3af](https://github.com/andresriancho/w3af) ⭐ 4,915 | 🐛 2,033 | 🌐 Python | 📅 2023-02-22 - Web application attack and audit framework.
-* [NoSQLMap](https://github.com/codingo/NoSQLMap) ⭐ 3,374 | 🐛 2 | 🌐 Python | 📅 2026-10-13 - Automated NoSQL database enumeration and exploitation.
+* [NoSQLMap](https://github.com/codingo/NoSQLMap) ⭐ 3,375 | 🐛 2 | 🌐 Python | 📅 2026-10-13 - Automated NoSQL database enumeration and exploitation.
 * [Burp Suite](https://portswigger.net/burp) - Industry-standard web application security testing toolkit.
 * [OWASP ZAP](https://www.zaproxy.org/) - Open-source web application security scanner.
 * [Caido](https://caido.io/) - Modern web security testing toolkit and proxy.
@@ -2538,21 +2538,21 @@ custom made google search engine for perticular fields
 
 ### Reconnaissance & Enumeration
 
-* [Amass](https://github.com/owasp-amass/amass) ⭐ 15,583 | 🐛 265 | 🌐 Go | 📅 2026-12-01 - In-depth attack surface mapping and asset discovery.
-* [Subfinder](https://github.com/projectdiscovery/subfinder) ⭐ 14,904 | 🐛 11 | 🌐 Go | 📅 2026-12-01 - Fast passive subdomain enumeration tool.
-* [Sublist3r](https://github.com/aboul3la/Sublist3r) ⭐ 11,106 | 🐛 254 | 🌐 Python | 📅 2024-08-02 - Fast subdomains enumeration tool.
-* [Knock](https://github.com/guelfoweb/knock) ⭐ 4,212 | 🐛 72 | 🌐 Python | 📅 2026-02-19 - Python tool to enumerate subdomains.
-* [Assetfinder](https://github.com/tomnomnom/assetfinder) ⭐ 3,726 | 🐛 43 | 🌐 Go | 📅 2024-06-07 - Find domains and subdomains related to a given domain.
+* [Amass](https://github.com/owasp-amass/amass) ⭐ 15,586 | 🐛 265 | 🌐 Go | 📅 2026-12-02 - In-depth attack surface mapping and asset discovery.
+* [Subfinder](https://github.com/projectdiscovery/subfinder) ⭐ 14,909 | 🐛 1 | 🌐 Go | 📅 2026-12-02 - Fast passive subdomain enumeration tool.
+* [Sublist3r](https://github.com/aboul3la/Sublist3r) ⭐ 11,107 | 🐛 254 | 🌐 Python | 📅 2024-08-02 - Fast subdomains enumeration tool.
+* [Knock](https://github.com/guelfoweb/knock) ⭐ 4,213 | 🐛 72 | 🌐 Python | 📅 2026-02-19 - Python tool to enumerate subdomains.
+* [Assetfinder](https://github.com/tomnomnom/assetfinder) ⭐ 3,727 | 🐛 43 | 🌐 Go | 📅 2024-06-07 - Find domains and subdomains related to a given domain.
 * [MassDNS](https://github.com/blechschmidt/massdns) ⭐ 3,672 | 🐛 14 | 🌐 C | 📅 2026-09-27 - High-performance DNS stub resolver.
-* [DNSRecon](https://github.com/darkoperator/dnsrecon) ⭐ 3,098 | 🐛 4 | 🌐 Python | 📅 2026-11-25 - DNS enumeration and scanning tool.
+* [DNSRecon](https://github.com/darkoperator/dnsrecon) ⭐ 3,099 | 🐛 4 | 🌐 Python | 📅 2026-11-25 - DNS enumeration and scanning tool.
 * [Fierce](https://github.com/mschwager/fierce) ⭐ 1,831 | 🐛 11 | 🌐 Python | 📅 2024-08-28 - DNS reconnaissance tool for locating non-contiguous IP space.
-* [Shuffledns](https://github.com/projectdiscovery/shuffledns) ⭐ 1,677 | 🐛 9 | 🌐 Go | 📅 2026-11-26 - Wrapper around massdns for subdomain bruteforcing.
+* [Shuffledns](https://github.com/projectdiscovery/shuffledns) ⭐ 1,677 | 🐛 6 | 🌐 Go | 📅 2026-12-02 - Wrapper around massdns for subdomain bruteforcing.
 * [Chaos](https://chaos.projectdiscovery.io/) - Project Discovery's internet-wide asset dataset.
 
 ### Vulnerability Scanning
 
-* [Nuclei](https://github.com/projectdiscovery/nuclei) ⭐ 33,484 | 🐛 121 | 🌐 Go | 📅 2026-12-01 - Fast vulnerability scanner based on YAML templates.
-* [Nikto](https://github.com/sullo/nikto) ⭐ 10,895 | 🐛 0 | 🌐 Perl | 📅 2026-11-15 - Web server scanner for dangerous files and outdated software.
+* [Nuclei](https://github.com/projectdiscovery/nuclei) ⭐ 33,519 | 🐛 122 | 🌐 Go | 📅 2026-12-02 - Fast vulnerability scanner based on YAML templates.
+* [Nikto](https://github.com/sullo/nikto) ⭐ 10,900 | 🐛 0 | 🌐 Perl | 📅 2026-11-15 - Web server scanner for dangerous files and outdated software.
 * [OpenVAS](https://www.openvas.org/) - Open-source vulnerability scanner and management solution.
 * [Nessus](https://www.tenable.com/products/nessus) - Comprehensive vulnerability assessment solution.
 * [Acunetix](https://www.acunetix.com/) - Automated web application security scanner.
@@ -2567,19 +2567,19 @@ custom made google search engine for perticular fields
 
 ### Content Discovery & Fuzzing
 
-* [SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,077 | 🐛 13 | 🌐 PHP | 📅 2026-12-01 - Collection of multiple types of lists for security assessments.
-* [ffuf](https://github.com/ffuf/ffuf) ⭐ 17,145 | 🐛 249 | 🌐 Go | 📅 2026-09-26 - Fast web fuzzer written in Go.
-* [Dirsearch](https://github.com/maurosoria/dirsearch) ⭐ 15,137 | 🐛 25 | 🌐 Python | 📅 2026-11-05 - Web path scanner and directory brute-forcing tool.
-* [Gobuster](https://github.com/OJ/gobuster) ⭐ 14,371 | 🐛 27 | 🌐 Go | 📅 2026-11-24 - Directory/file, DNS and VHost busting tool.
-* [Feroxbuster](https://github.com/epi052/feroxbuster) ⭐ 8,214 | 🐛 29 | 🌐 Rust | 📅 2026-11-12 - Fast, simple, recursive content discovery tool.
-* [Wfuzz](https://github.com/xmendez/wfuzz) ⭐ 6,610 | 🐛 117 | 🌐 Python | 📅 2026-01-21 - Web application fuzzer for brute-forcing.
+* [SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,105 | 🐛 13 | 🌐 PHP | 📅 2026-12-02 - Collection of multiple types of lists for security assessments.
+* [ffuf](https://github.com/ffuf/ffuf) ⭐ 17,152 | 🐛 249 | 🌐 Go | 📅 2026-09-26 - Fast web fuzzer written in Go.
+* [Dirsearch](https://github.com/maurosoria/dirsearch) ⭐ 15,143 | 🐛 30 | 🌐 Python | 📅 2026-12-02 - Web path scanner and directory brute-forcing tool.
+* [Gobuster](https://github.com/OJ/gobuster) ⭐ 14,374 | 🐛 27 | 🌐 Go | 📅 2026-11-24 - Directory/file, DNS and VHost busting tool.
+* [Feroxbuster](https://github.com/epi052/feroxbuster) ⭐ 8,215 | 🐛 32 | 🌐 Rust | 📅 2026-12-01 - Fast, simple, recursive content discovery tool.
+* [Wfuzz](https://github.com/xmendez/wfuzz) ⭐ 6,612 | 🐛 117 | 🌐 Python | 📅 2026-01-21 - Web application fuzzer for brute-forcing.
 * [DirBuster](https://www.owasp.org/index.php/Category:OWASP_DirBuster_Project) - OWASP multi-threaded directory and file brute-forcing application.
 
 ### API Security Testing
 
-* [Arjun](https://github.com/s0md3v/Arjun) ⭐ 6,464 | 🐛 25 | 🌐 Python | 📅 2025-02-20 - HTTP parameter discovery tool.
-* [Kiterunner](https://github.com/assetnote/kiterunner) ⭐ 3,313 | 🐛 51 | 🌐 Go | 📅 2026-07-10 - API endpoint and content discovery tool.
-* [ParamSpider](https://github.com/devanshbatham/ParamSpider) ⭐ 3,217 | 🐛 40 | 🌐 Python | 📅 2026-03-07 - Mining parameters from dark corners of web archives.
+* [Arjun](https://github.com/s0md3v/Arjun) ⭐ 6,467 | 🐛 25 | 🌐 Python | 📅 2025-02-20 - HTTP parameter discovery tool.
+* [Kiterunner](https://github.com/assetnote/kiterunner) ⭐ 3,315 | 🐛 51 | 🌐 Go | 📅 2026-07-10 - API endpoint and content discovery tool.
+* [ParamSpider](https://github.com/devanshbatham/ParamSpider) ⭐ 3,218 | 🐛 40 | 🌐 Python | 📅 2026-03-07 - Mining parameters from dark corners of web archives.
 * [Postman](https://www.postman.com/) - API platform for building and testing APIs.
 * [Insomnia](https://insomnia.rest/) - API client for REST, GraphQL, and gRPC.
 * [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) - API security risks documentation and guidelines.
@@ -2593,22 +2593,22 @@ custom made google search engine for perticular fields
 
 ### Mobile Security
 
-* [Jadx](https://github.com/skylot/jadx) ⭐ 52,136 | 🐛 475 | 🌐 Java | 📅 2026-11-25 - Dex to Java decompiler for Android applications.
-* [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,404 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Automated mobile application security testing framework.
-* [Objection](https://github.com/sensepost/objection) ⭐ 9,544 | 🐛 58 | 🌐 Python | 📅 2026-10-27 - Runtime mobile exploration toolkit powered by Frida.
+* [Jadx](https://github.com/skylot/jadx) ⭐ 52,155 | 🐛 481 | 🌐 Java | 📅 2026-11-25 - Dex to Java decompiler for Android applications.
+* [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,412 | 🐛 7 | 🌐 Python | 📅 2026-12-02 - Automated mobile application security testing framework.
+* [Objection](https://github.com/sensepost/objection) ⭐ 9,546 | 🐛 58 | 🌐 Python | 📅 2026-10-27 - Runtime mobile exploration toolkit powered by Frida.
 * [Frida](https://frida.re/) - Dynamic instrumentation toolkit for reverse engineering.
 * [APKTool](https://ibotpeaches.github.io/Apktool/) - Tool for reverse engineering Android APK files.
 
 ### Reporting & Collaboration
 
-* [Faraday](https://github.com/infobyte/faraday) ⭐ 7,024 | 🐛 16 | 🌐 Python | 📅 2026-11-27 - Collaborative penetration test and vulnerability management platform.
+* [Faraday](https://github.com/infobyte/faraday) ⭐ 7,028 | 🐛 16 | 🌐 Python | 📅 2026-12-02 - Collaborative penetration test and vulnerability management platform.
 * [Reconness](https://github.com/reconness/reconness) ⭐ 325 | 🐛 25 | 🌐 C# | 📅 2026-10-12 - Web application for continuous reconnaissance.
 * [PlexTrac](https://plextrac.com/) - Pentest reporting and collaboration platform.
 * [Dradis](https://dradisframework.com/) - Open-source collaboration and reporting platform for security teams.
 
 ### Bug Bounty Resources
 
-* [Awesome Bug Bounty](https://github.com/djadmin/awesome-bug-bounty) ⭐ 6,004 | 🐛 34 | 📅 2026-03-07 - Curated list of bug bounty resources.
+* [Awesome Bug Bounty](https://github.com/djadmin/awesome-bug-bounty) ⭐ 6,005 | 🐛 34 | 📅 2026-03-07 - Curated list of bug bounty resources.
 * [HackerOne Hacktivity](https://hackerone.com/hacktivity) - Public disclosure of resolved security vulnerabilities.
 * [PentesterLand Bug Bounty Writeups](https://pentester.land/list-of-bug-bounty-writeups.html) - Collection of bug bounty writeup resources.
 * [Bug Bounty Forum](https://bugbountyforum.com/) - Community forum for bug bounty hunters.
@@ -2623,4 +2623,4 @@ custom made google search engine for perticular fields
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
